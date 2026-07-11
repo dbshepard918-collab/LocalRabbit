@@ -1,0 +1,95 @@
+{
+  "name": "example_login",
+  "metadata": {
+    "description": "Open browser and login to a website"
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "action": "hotkey",
+      "parameters": {
+        "keys": [
+          "win",
+          "r"
+        ]
+      },
+      "description": "Open Run dialog"
+    },
+    {
+      "step_number": 2,
+      "action": "wait",
+      "parameters": {
+        "seconds": 1
+      },
+      "description": "Wait"
+    },
+    {
+      "step_number": 3,
+      "action": "type",
+      "parameters": {
+        "text": "https://example.com/login"
+      },
+      "description": "Type URL"
+    },
+    {
+      "step_number": 4,
+      "action": "hotkey",
+      "parameters": {
+        "keys": [
+          "enter"
+        ]
+      },
+      "description": "Open URL"
+    },
+    {
+      "step_number": 5,
+      "action": "wait",
+      "parameters": {
+        "seconds": 3
+      },
+      "description": "Wait for page"
+    },
+    {
+      "step_number": 6,
+      "action": "click",
+      "parameters": {
+        "target": "Username field"
+      },
+      "description": "Click username"
+    },
+    {
+      "step_number": 7,
+      "action": "type",
+      "parameters": {
+        "text": "your_username"
+      },
+      "description": "Type username"
+    },
+    {
+      "step_number": 8,
+      "action": "hotkey",
+      "parameters": {
+        "keys": [
+          "tab"
+        ]
+      },
+      "description": "Tab to password"
+    },
+    {
+      "step_number": 9,
+      "action": "type",
+      "parameters": {
+        "text": "your_password"
+      },
+      "description": "Type password"
+    },
+    {
+      "step_number": 10,
+      "action": "click",
+      "parameters": {
+        "target": "Login button"
+      },
+      "description": "Click login"
+    }
+  ]
+}

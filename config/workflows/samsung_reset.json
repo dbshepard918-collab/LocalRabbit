@@ -1,0 +1,66 @@
+{
+  "name": "samsung_reset",
+  "metadata": {
+    "description": "Factory reset Samsung Galaxy via Settings",
+    "warning": "Erases all data!"
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "action": "click",
+      "parameters": {
+        "target": "Settings"
+      },
+      "description": "Open Settings"
+    },
+    {
+      "step_number": 2,
+      "action": "scroll",
+      "parameters": {
+        "direction": "down",
+        "amount": 3
+      },
+      "description": "Scroll to General Management"
+    },
+    {
+      "step_number": 3,
+      "action": "click",
+      "parameters": {
+        "target": "General management"
+      },
+      "description": "Tap General Management"
+    },
+    {
+      "step_number": 4,
+      "action": "click",
+      "parameters": {
+        "target": "Reset"
+      },
+      "description": "Tap Reset"
+    },
+    {
+      "step_number": 5,
+      "action": "click",
+      "parameters": {
+        "target": "Factory data reset"
+      },
+      "description": "Tap Factory data reset"
+    },
+    {
+      "step_number": 6,
+      "action": "click",
+      "parameters": {
+        "target": "Reset"
+      },
+      "description": "Confirm Reset"
+    },
+    {
+      "step_number": 7,
+      "action": "click",
+      "parameters": {
+        "target": "Delete all"
+      },
+      "description": "Delete all data"
+    }
+  ]
+}

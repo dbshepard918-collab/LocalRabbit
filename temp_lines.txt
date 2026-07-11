@@ -1,0 +1,70 @@
+
+try:
+    from faster_whisper import WhisperModel
+    WHISPER_AVAILABLE = True
+except ImportError:
+    WHISPER_AVAILABLE = False
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+OLLAMA_URL = "http://localhost:11434"
+MODEL = "llava"
+AGENT_INTERVAL = 15  # seconds between agent cycles
+MEMORY_DB = "memory.db"
+SCREENSHOT_PATH = "screen.png"
+AUDIO_PATH = "voice_input.wav"
+SAMPLE_RATE = 16000
+RECORD_SECONDS = 5
+
+# ===================================================================
+# SYNC STATUS CONFIGURATION (OpenClaw Gateway + Raft Bridge)
+# ===================================================================
+GATEWAY_URL = 'http://127.0.0.1:18789'
+RAFT_BRIDGE_URL = 'http://127.0.0.1:56894'
+RAFT_PROFILE = 'local-rabbit'
+RAFT_NODE_ID = 'bc951a05-84cc-4b58-9256-2ca30417e6e9'
+SYNC_CHECK_INTERVAL = 10  # seconds between health checks
+
+# ============================================================
+# MEMORY (SQLite Persistence)
+# ============================================================
+db = sqlite3.connect(MEMORY_DB, check_same_thread=False)
+db.execute("""CREATE TABLE IF NOT EXISTS memories (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    timestamp TEXT,
+    task TEXT,
+    result TEXT,
+    mode TEXT
+)""")
+db.execute("""CREATE TABLE IF NOT EXISTS scheduled_tasks (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    task TEXT,
+    interval_seconds INTEGER,
+    active INTEGER DEFAULT 1,
+    created TEXT
+)""")
+db.commit()
+
+def remember(task, result, mode="agent"):
+    db.execute("INSERT INTO memories (timestamp, task, result, mode) VALUES (?, ?, ?, ?)",
+               (datetime.now().isoformat(), task, result, mode))
+    db.commit()
+
+def recall(limit=10):
+    rows = db.execute("SELECT timestamp, task, result FROM memories ORDER BY id DESC LIMIT ?", (limit,)).fetchall()
+    return rows
+
+# ============================================================
+# TOOLS REGISTRY (R1 Rabbit-like tool calling)
+# ============================================================
+def open_notepad():
+    subprocess.Popen("notepad.exe")
+    return "Notepad opened"
+
+def open_chrome():
+    try:
+        subprocess.Popen([r"C:\Program Files\Google\Chrome\Application\chrome.exe"])
+        return "Chrome opened"
+    except Exception:
+        subprocess.Popen("start chrome", shell=True)

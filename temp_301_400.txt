@@ -1,0 +1,100 @@
+        return
+    if not pending_tasks:
+        return
+    
+    task = pending_tasks.pop(0)
+    timestamp = datetime.now().strftime("%H:%M:%S")
+    agent_log.append(f"[{timestamp}] Processing: {task}")
+    
+    response = ask_agent(task)
+    result = execute_action(response)
+    
+    result_text = result.get("result", result.get("text", str(result)))
+    remember(task, result_text, "agent_loop")
+    agent_log.append(f"[{timestamp}] Result: {result_text[:100]}")
+
+def start_scheduler():
+    """Initialize and start the APScheduler"""
+    scheduler.add_job(agent_cycle, "interval", seconds=AGENT_INTERVAL, id="agent_loop", replace_existing=True)
+    if not scheduler.running:
+        scheduler.start()
+
+def stop_scheduler():
+    """Stop the scheduler"""
+    global agent_active
+    agent_active = False
+    if scheduler.running:
+        scheduler.shutdown(wait=False)
+
+# ============================================================
+# FLET UI (Control Center)
+# ============================================================
+def main(page: ft.Page):
+    page.title = "LocalRabbit - AI Desktop Agent (Flet)"
+    page.window.width = 1100
+    page.window.height = 750
+    page.theme_mode = ft.ThemeMode.DARK
+    page.padding = 0
+    page.bgcolor = "#0f0f14"
+    page.scroll = None
+
+    current_mode = "Home"
+    connected, models = check_ollama_connection()
+    status_color = ft.Colors.GREEN if connected else ft.Colors.RED
+    status_text = "Connected" if connected else "Disconnected"
+    
+    # Start the background scheduler
+    start_scheduler()
+    
+    # Initialize whisper in background
+    threading.Thread(target=init_whisper, daemon=True).start()
+
+    # Status indicator
+    status_indicator = ft.Container(
+        content=ft.Row([
+            ft.Icon(ft.Icons.CIRCLE, color=status_color, size=12),
+            ft.Text(f"Ollama: {status_text}", size=12, color=status_color),
+        ], spacing=5),
+        padding=10,
+    )
+    
+    # Sync status bar (Gateway + Raft Bridge)
+    gw_ok, gw_status = check_gateway_health()
+    raft_ok, raft_info = check_raft_bridge_health()
+    gw_color = ft.Colors.GREEN if gw_ok else ft.Colors.RED
+    raft_color = ft.Colors.GREEN if raft_ok else ft.Colors.RED
+    gw_label = ft.Text("GW", size=10, color=gw_color, weight=ft.FontWeight.BOLD)
+    raft_label = ft.Text("RAFT", size=10, color=raft_color, weight=ft.FontWeight.BOLD)
+    gw_dot = ft.Icon(ft.Icons.CIRCLE, color=gw_color, size=8)
+    raft_dot = ft.Icon(ft.Icons.CIRCLE, color=raft_color, size=8)
+
+    sync_status_bar = ft.Container(
+        content=ft.Row([
+            ft.Text("SYNC", size=10, color=ft.Colors.WHITE70, weight=ft.FontWeight.BOLD),
+            ft.Container(width=1, height=12, bgcolor=ft.Colors.WHITE24),
+            gw_dot,
+            gw_label,
+            ft.Container(width=1, height=12, bgcolor=ft.Colors.WHITE24),
+            raft_dot,
+            raft_label,
+        ], spacing=4, vertical_alignment=ft.CrossAxisAlignment.CENTER),
+        padding=5,
+        border_radius=4,
+        bgcolor=ft.Colors.with_opacity(0.3, ft.Colors.BLACK),
+    )
+
+    # Agent status indicator
+    agent_status = ft.Text("Agent: Active", size=11, color=ft.Colors.AMBER)
+
+    # Output log
+    output_log = ft.ListView(expand=True, spacing=2, auto_scroll=True)
+
+    def log_message(msg, color=ft.Colors.WHITE):
+        output_log.controls.append(
+            ft.Text(msg, size=13, color=color, selectable=True)
+        )
+        page.update()
+
+    # Task input
+    task_input = ft.TextField(
+        hint_text="Enter task or speak a command...",

@@ -1,0 +1,57 @@
+# LocalRabbit Configuration
+vision:
+  model: llava
+  ollama_url: http://localhost:11434
+  temperature: 0.2
+  max_tokens: 4096
+  timeout: 120
+
+planning:
+  model: llama3.2:latest
+  temperature: 0.2
+  max_iterations: 10
+  use_smart_routing: true
+
+ai_providers:
+  openai:
+    api_key: ''
+    endpoint: https://api.openai.com/v1/chat/completions
+    model: gpt-4o
+    enabled: false
+  anthropic:
+    api_key: ''
+    endpoint: https://api.anthropic.com/v1/messages
+    model: claude-sonnet-4-20250514
+    enabled: false
+
+agent:
+  name: LocalRabbit
+  version: 0.1.0
+  max_retries: 3
+  screenshot_interval: 1
+  verbose: true
+
+safety:
+  enabled: true
+  blocked_apps:
+    - Task Manager
+    - Registry Editor
+    - System Configuration
+  blocked_actions:
+    - format
+    - del /f
+    - rm -rf
+  require_confirmation: false
+  max_clicks_per_second: 5
+
+io:
+  screenshot_dir: screenshots
+  log_dir: logs
+  temp_dir: temp
+  save_screenshots: true
+  log_actions: true
+
+workflows:
+  enabled: true
+  workflow_dir: workflows
+  auto_save: true

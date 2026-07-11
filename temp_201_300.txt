@@ -1,0 +1,100 @@
+{{"tool": "tool_name", "args": {{}}, "reasoning": "brief explanation"}}
+
+If no tool is needed, respond with:
+{{"tool": "none", "response": "your helpful answer", "reasoning": "explanation"}}
+"""
+    return query_ollama(prompt)
+
+# ============================================================
+# VOICE INPUT (Faster-Whisper)
+# ============================================================
+whisper_model = None
+
+def init_whisper():
+    global whisper_model
+    if WHISPER_AVAILABLE and whisper_model is None:
+        try:
+            whisper_model = WhisperModel("base", device="cpu", compute_type="int8")
+            return True
+        except Exception:
+            return False
+    return WHISPER_AVAILABLE
+
+def record_audio(duration=RECORD_SECONDS):
+    """Record audio from microphone"""
+    if not AUDIO_AVAILABLE:
+        return None
+    try:
+        audio = sd.rec(int(duration * SAMPLE_RATE), samplerate=SAMPLE_RATE, channels=1, dtype="float32")
+        sd.wait()
+        audio_int16 = (audio * 32767).astype(np.int16)
+        wavfile.write(AUDIO_PATH, SAMPLE_RATE, audio_int16)
+        return AUDIO_PATH
+    except Exception as e:
+        return None
+
+def transcribe_audio(audio_path=AUDIO_PATH):
+    """Transcribe audio using Faster-Whisper"""
+    if not WHISPER_AVAILABLE or whisper_model is None:
+        return "Whisper not available"
+    try:
+        segments, _ = whisper_model.transcribe(audio_path)
+        text = ""
+        for segment in segments:
+            text += segment.text
+        return text.strip()
+    except Exception as e:
+        return f"Transcription error: {str(e)}"
+
+def listen_and_transcribe():
+    """Full voice pipeline: record then transcribe"""
+    audio_path = record_audio()
+    if audio_path is None:
+        return "Audio recording failed"
+    return transcribe_audio(audio_path)
+
+# ============================================================
+# ACTION EXECUTION (R1 Rabbit-style tool dispatch)
+# ============================================================
+def execute_action(action_json):
+    """Parse LLM response and execute the appropriate tool"""
+    try:
+        text = action_json.strip()
+        start = text.find("{")
+        end = text.rfind("}") + 1
+        if start >= 0 and end > start:
+            parsed = json.loads(text[start:end])
+        else:
+            return {"status": "no_action", "response": text}
+        
+        tool_name = parsed.get("tool", "none")
+        args = parsed.get("args", {})
+        reasoning = parsed.get("reasoning", "")
+        
+        if tool_name == "none" or tool_name not in TOOLS:
+            return {"status": "response", "text": parsed.get("response", text), "reasoning": reasoning}
+        
+        tool_func = TOOLS[tool_name]
+        if args:
+            result = tool_func(**args)
+        else:
+            result = tool_func()
+        
+        return {"status": "executed", "tool": tool_name, "result": result, "reasoning": reasoning}
+    except json.JSONDecodeError:
+        return {"status": "response", "text": action_json}
+    except Exception as e:
+        return {"status": "error", "error": str(e)}
+
+# ============================================================
+# AGENT LOOP (Background Agent with APScheduler)
+# ============================================================
+pending_tasks = []
+agent_active = True
+agent_log = []
+scheduler = BackgroundScheduler()
+
+def agent_cycle():
+    """Background agent cycle - checks and executes pending tasks"""
+    global agent_active
+    if not agent_active:

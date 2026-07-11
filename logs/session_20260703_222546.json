@@ -1,0 +1,5192 @@
+{
+  "session": "20260703_222546",
+  "start": "2026-07-03T22:25:46.433525",
+  "entries": [
+    {
+      "timestamp": "2026-07-03T22:25:46.433524",
+      "elapsed": 0.0,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:48.338900",
+      "elapsed": 1.91,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:50.377135",
+      "elapsed": 3.94,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:52.064365",
+      "elapsed": 5.63,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2157,
+          "y": 225,
+          "button": "Button.left",
+          "window": "Windows PowerShell"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:52.597993",
+      "elapsed": 6.16,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "DLAM - Google Chrome",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:53.337242",
+      "elapsed": 6.9,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1613,
+          "y": 1577,
+          "button": "Button.left",
+          "window": "DLAM - Google Chrome"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:54.548483",
+      "elapsed": 8.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "DLAM - Google Chrome",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:55.755766",
+      "elapsed": 9.32,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1447,
+          "y": 1603,
+          "button": "Button.left",
+          "window": "DLAM - Google Chrome"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:56.480134",
+      "elapsed": 10.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "DLAM - Google Chrome",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:57.702123",
+      "elapsed": 11.27,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2489,
+          "y": 62,
+          "button": "Button.left",
+          "window": "DLAM - Google Chrome"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:58.547610",
+      "elapsed": 12.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "*Untitled - Notepad",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:25:59.141972",
+      "elapsed": 12.71,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1677,
+          "y": 1767,
+          "button": "Button.left",
+          "window": "*Untitled - Notepad"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:00.558658",
+      "elapsed": 14.13,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:03.049645",
+      "elapsed": 16.62,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:04.985898",
+      "elapsed": 18.55,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:07.217214",
+      "elapsed": 20.78,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:08.917095",
+      "elapsed": 22.48,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:10.920151",
+      "elapsed": 24.49,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:12.932742",
+      "elapsed": 26.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:14.947301",
+      "elapsed": 28.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:16.940442",
+      "elapsed": 30.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:18.944609",
+      "elapsed": 32.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:21.042541",
+      "elapsed": 34.61,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:23.196065",
+      "elapsed": 36.76,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:25.249021",
+      "elapsed": 38.82,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:27.247533",
+      "elapsed": 40.81,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:29.335631",
+      "elapsed": 42.9,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:31.465321",
+      "elapsed": 45.03,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:33.479398",
+      "elapsed": 47.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:35.487274",
+      "elapsed": 49.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:37.491720",
+      "elapsed": 51.06,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:39.516821",
+      "elapsed": 53.08,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:41.521491",
+      "elapsed": 55.09,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:43.532047",
+      "elapsed": 57.1,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:45.551434",
+      "elapsed": 59.12,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:47.478551",
+      "elapsed": 61.05,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 925,
+          "y": 231,
+          "button": "Button.left",
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:47.604278",
+      "elapsed": 61.17,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:49.687009",
+      "elapsed": 63.25,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:50.973907",
+      "elapsed": 64.54,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1245,
+          "y": 937,
+          "button": "Button.left",
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:51.804192",
+      "elapsed": 65.37,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "New tab - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:53.647589",
+      "elapsed": 67.21,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:55.819347",
+      "elapsed": 69.39,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:26:57.891836",
+      "elapsed": 71.46,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:00.007855",
+      "elapsed": 73.57,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:01.952516",
+      "elapsed": 75.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:04.011721",
+      "elapsed": 77.58,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:06.054245",
+      "elapsed": 79.62,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:08.103529",
+      "elapsed": 81.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:10.140618",
+      "elapsed": 83.71,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:12.242462",
+      "elapsed": 85.81,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:14.166446",
+      "elapsed": 87.73,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:16.221573",
+      "elapsed": 89.79,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:18.289278",
+      "elapsed": 91.86,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:20.324779",
+      "elapsed": 93.89,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:22.355185",
+      "elapsed": 95.92,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:24.379755",
+      "elapsed": 97.95,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:26.411407",
+      "elapsed": 99.98,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:28.449010",
+      "elapsed": 102.02,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:30.511346",
+      "elapsed": 104.08,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:32.541435",
+      "elapsed": 106.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:34.562970",
+      "elapsed": 108.13,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:35.178457",
+      "elapsed": 108.74,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1770,
+          "y": 1170,
+          "button": "Button.left",
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:36.614737",
+      "elapsed": 110.18,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in to your account - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:38.444838",
+      "elapsed": 112.01,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 389,
+          "y": 985,
+          "button": "Button.left",
+          "window": "mySNHU - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:38.570298",
+      "elapsed": 112.14,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "*Untitled - Notepad",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:40.651303",
+      "elapsed": 114.22,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "*Untitled - Notepad",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:42.669816",
+      "elapsed": 116.24,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "*Untitled - Notepad",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:42.706224",
+      "elapsed": 116.27,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2232,
+          "y": 350,
+          "button": "Button.left",
+          "window": "*Untitled - Notepad"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:44.461323",
+      "elapsed": 118.03,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 863,
+          "y": 1760,
+          "button": "Button.left",
+          "window": "mySNHU - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:44.866334",
+      "elapsed": 118.43,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Search",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:46.937953",
+      "elapsed": 120.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Search",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:48.125582",
+      "elapsed": 121.69,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1167,
+          "y": 1426,
+          "button": "Button.left",
+          "window": "Search"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:48.879830",
+      "elapsed": 122.45,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:50.739046",
+      "elapsed": 124.31,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:51.139083",
+      "elapsed": 124.71,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2453,
+          "y": 194,
+          "button": "Button.left",
+          "window": "Windows PowerShell"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:52.853383",
+      "elapsed": 126.42,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "mySNHU - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:54.155364",
+      "elapsed": 127.72,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 850,
+          "y": 839,
+          "button": "Button.left",
+          "window": "mySNHU - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:54.885272",
+      "elapsed": 128.45,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Working... and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:56.931842",
+      "elapsed": 130.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:58.811467",
+      "elapsed": 132.38,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1385,
+          "y": 931,
+          "button": "Button.left",
+          "window": "Homepage - Southern New Hampshire University and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:27:59.023932",
+      "elapsed": 132.59,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:01.053066",
+      "elapsed": 134.62,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:03.065841",
+      "elapsed": 136.63,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:04.397865",
+      "elapsed": 137.96,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2385,
+          "y": 100,
+          "button": "Button.left",
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:04.998976",
+      "elapsed": 138.57,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:06.928244",
+      "elapsed": 140.49,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:08.949610",
+      "elapsed": 142.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:10.977506",
+      "elapsed": 144.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:13.004634",
+      "elapsed": 146.57,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:13.526213",
+      "elapsed": 147.09,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 475,
+          "y": 458,
+          "button": "Button.left",
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:15.033729",
+      "elapsed": 148.6,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:16.430780",
+      "elapsed": 150.0,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 417,
+          "y": 714,
+          "button": "Button.left",
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:17.067039",
+      "elapsed": 150.63,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:19.201198",
+      "elapsed": 152.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Mobius - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:20.821456",
+      "elapsed": 154.39,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 398,
+          "y": 638,
+          "button": "Button.left",
+          "window": "Mobius - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:21.266318",
+      "elapsed": 154.83,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Mobius - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:23.311138",
+      "elapsed": 156.88,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:25.349851",
+      "elapsed": 158.92,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:27.390665",
+      "elapsed": 160.96,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:29.430142",
+      "elapsed": 163.0,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:31.503304",
+      "elapsed": 165.07,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:33.534848",
+      "elapsed": 167.1,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:35.584718",
+      "elapsed": 169.15,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:36.237542",
+      "elapsed": 169.8,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1115,
+          "y": 498,
+          "button": "Button.left",
+          "window": "Module One - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 1 more page - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:37.496022",
+      "elapsed": 171.06,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "learn.snhu.edu/d2l/le/lti/2321655/toolLaunch/5383932/1839979453?contentTopicId=50821602 and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:39.569044",
+      "elapsed": 173.14,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:41.599505",
+      "elapsed": 175.17,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:43.589605",
+      "elapsed": 177.16,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:45.673854",
+      "elapsed": 179.24,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:47.791025",
+      "elapsed": 181.36,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:49.793654",
+      "elapsed": 183.36,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:51.895242",
+      "elapsed": 185.46,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:52.831216",
+      "elapsed": 186.4,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2491,
+          "y": 1667,
+          "button": "Button.left",
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:53.902306",
+      "elapsed": 187.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:55.898156",
+      "elapsed": 189.46,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:57.929254",
+      "elapsed": 191.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:28:59.964950",
+      "elapsed": 193.53,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:01.968637",
+      "elapsed": 195.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:03.989467",
+      "elapsed": 197.56,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:05.983339",
+      "elapsed": 199.55,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:07.355030",
+      "elapsed": 200.92,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 51,
+          "y": 313,
+          "button": "Button.left",
+          "window": "Southern New Hampshire University - 1-3 Reading and Participation Activities and 2 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:08.017477",
+      "elapsed": 201.58,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "1-3 Module One: Mobius Reading and Participation Activities - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 2 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:09.857288",
+      "elapsed": 203.42,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2615,
+          "y": 1257,
+          "button": "Button.left",
+          "window": "1-3 Module One: Mobius Reading and Participation Activities - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 2 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:10.026184",
+      "elapsed": 203.59,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Untitled and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:12.103826",
+      "elapsed": 205.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:14.099491",
+      "elapsed": 207.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:16.194613",
+      "elapsed": 209.76,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:18.302796",
+      "elapsed": 211.87,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:20.295545",
+      "elapsed": 213.86,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:22.375182",
+      "elapsed": 215.94,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:24.470189",
+      "elapsed": 218.04,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:26.568556",
+      "elapsed": 220.14,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:28.703946",
+      "elapsed": 222.27,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:30.713447",
+      "elapsed": 224.28,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:32.711034",
+      "elapsed": 226.28,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:34.707602",
+      "elapsed": 228.27,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:36.815189",
+      "elapsed": 230.38,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:38.851055",
+      "elapsed": 232.42,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:40.848200",
+      "elapsed": 234.41,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:42.841975",
+      "elapsed": 236.41,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:42.875727",
+      "elapsed": 236.44,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 95,
+          "y": 321,
+          "button": "Button.left",
+          "window": "Southern New Hampshire University - Review Policies and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:44.779735",
+      "elapsed": 238.35,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2577,
+          "y": 652,
+          "button": "Button.left",
+          "window": "1-4 Module One: Mobius Problem Set - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:44.945320",
+      "elapsed": 238.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "1-4 Module One: Mobius Problem Set - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:47.043512",
+      "elapsed": 240.61,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "1-5 Reminders - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:49.123929",
+      "elapsed": 242.69,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "1-5 Reminders - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:49.634205",
+      "elapsed": 243.2,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2588,
+          "y": 477,
+          "button": "Button.left",
+          "window": "1-5 Reminders - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:51.368061",
+      "elapsed": 244.93,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module Two - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:53.190807",
+      "elapsed": 246.76,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 339,
+          "y": 292,
+          "button": "Button.left",
+          "window": "Module Two - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:53.329055",
+      "elapsed": 246.9,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Module Two - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:53.739556",
+      "elapsed": 247.31,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 306,
+          "y": 305,
+          "button": "Button.left",
+          "window": "Module Two - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:55.430299",
+      "elapsed": 249.0,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:57.425043",
+      "elapsed": 250.99,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:29:59.540008",
+      "elapsed": 253.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:00.337606",
+      "elapsed": 253.9,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2201,
+          "y": 311,
+          "button": "Button.left",
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:01.493963",
+      "elapsed": 255.06,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:03.586978",
+      "elapsed": 257.15,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:04.129621",
+      "elapsed": 257.7,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2092,
+          "y": 488,
+          "button": "Button.left",
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:05.615518",
+      "elapsed": 259.18,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:07.615558",
+      "elapsed": 261.18,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:09.710689",
+      "elapsed": 263.28,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:11.703195",
+      "elapsed": 265.27,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:13.803928",
+      "elapsed": 267.37,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:15.907871",
+      "elapsed": 269.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:17.911455",
+      "elapsed": 271.48,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:20.006016",
+      "elapsed": 273.57,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:22.105423",
+      "elapsed": 275.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:24.120674",
+      "elapsed": 277.69,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:26.124879",
+      "elapsed": 279.69,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:28.130808",
+      "elapsed": 281.7,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:30.228599",
+      "elapsed": 283.8,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:32.335541",
+      "elapsed": 285.9,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:34.354771",
+      "elapsed": 287.92,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:36.452870",
+      "elapsed": 290.02,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:38.552978",
+      "elapsed": 292.12,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:39.960923",
+      "elapsed": 293.53,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 409,
+          "y": 455,
+          "button": "Button.left",
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:40.654923",
+      "elapsed": 294.22,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:41.738895",
+      "elapsed": 295.31,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 288,
+          "y": 314,
+          "button": "Button.left",
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:42.374806",
+      "elapsed": 295.94,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 320,
+          "y": 314,
+          "button": "Button.left",
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:42.666882",
+      "elapsed": 296.23,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Moving Ahead in the Course - MAT-142-12825-M01 Precalculus with Limits 2026 C-4 (Jun - Aug) and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:44.739929",
+      "elapsed": 298.31,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:46.825000",
+      "elapsed": 300.39,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:48.337132",
+      "elapsed": 301.9,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2127,
+          "y": 1083,
+          "button": "Button.left",
+          "window": "Homepage - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:48.943313",
+      "elapsed": 302.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:50.844548",
+      "elapsed": 304.41,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:52.832940",
+      "elapsed": 306.4,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:53.987869",
+      "elapsed": 307.55,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 563,
+          "y": 192,
+          "button": "Button.left",
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:54.931012",
+      "elapsed": 308.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:56.930691",
+      "elapsed": 310.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:58.405226",
+      "elapsed": 311.97,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 430,
+          "y": 412,
+          "button": "Button.left",
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:58.970747",
+      "elapsed": 312.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Summer Reading Recommendations - Southern New Hampshire University and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:30:59.550589",
+      "elapsed": 313.12,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 290,
+          "y": 155,
+          "button": "Button.left",
+          "window": "Free Coding Videos & Tutorials Library | Codecademy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:00.675622",
+      "elapsed": 314.24,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 315,
+          "y": 386,
+          "button": "Button.left",
+          "window": "Free Coding Videos & Tutorials Library | Codecademy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:01.040402",
+      "elapsed": 314.61,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Free Coding Videos & Tutorials Library | Codecademy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:03.069715",
+      "elapsed": 316.64,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:04.328352",
+      "elapsed": 317.89,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2042,
+          "y": 766,
+          "button": "Button.left",
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:05.116461",
+      "elapsed": 318.68,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in - Google Accounts - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:05.912625",
+      "elapsed": 319.48,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1208,
+          "y": 609,
+          "button": "Button.left",
+          "window": "Sign in - Google Accounts - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:06.974075",
+      "elapsed": 320.54,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 451,
+          "y": 1353,
+          "button": "Button.left",
+          "window": "Sign in - Google Accounts - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:07.152522",
+      "elapsed": 320.72,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:09.156955",
+      "elapsed": 322.72,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:10.761070",
+      "elapsed": 324.33,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1998,
+          "y": 1607,
+          "button": "Button.left",
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:11.729409",
+      "elapsed": 325.3,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:13.259990",
+      "elapsed": 326.83,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:15.267318",
+      "elapsed": 328.83,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1466,
+          "y": 675,
+          "button": "Button.left",
+          "window": ""
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:15.338408",
+      "elapsed": 328.9,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:16.355520",
+      "elapsed": 329.92,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1502,
+          "y": 1465,
+          "button": "Button.left",
+          "window": ""
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:17.381088",
+      "elapsed": 330.95,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:19.443122",
+      "elapsed": 333.01,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:21.647956",
+      "elapsed": 335.21,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:23.067643",
+      "elapsed": 336.63,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2052,
+          "y": 1416,
+          "button": "Button.left",
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:23.601362",
+      "elapsed": 337.17,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:25.003781",
+      "elapsed": 338.57,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1838,
+          "y": 1405,
+          "button": "Button.left",
+          "window": ""
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:25.650502",
+      "elapsed": 339.22,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:26.480333",
+      "elapsed": 340.05,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1949,
+          "y": 792,
+          "button": "Button.left",
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:27.690543",
+      "elapsed": 341.26,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:28.740850",
+      "elapsed": 342.31,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1897,
+          "y": 1524,
+          "button": "Button.left",
+          "window": ""
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:29.751077",
+      "elapsed": 343.32,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Sign in - Google Accounts - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:30.005033",
+      "elapsed": 343.57,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1570,
+          "y": 1000,
+          "button": "Button.left",
+          "window": "Sign in - Google Accounts - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:31.790597",
+      "elapsed": 345.36,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:33.806618",
+      "elapsed": 347.37,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:35.837642",
+      "elapsed": 349.4,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:37.868473",
+      "elapsed": 351.43,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:39.897700",
+      "elapsed": 353.46,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:41.913873",
+      "elapsed": 355.48,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:43.929195",
+      "elapsed": 357.5,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:45.947371",
+      "elapsed": 359.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:47.949624",
+      "elapsed": 361.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:49.100513",
+      "elapsed": 362.67,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1614,
+          "y": 751,
+          "button": "Button.left",
+          "window": "Dashboard | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:50.079072",
+      "elapsed": 363.65,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Linear equations and inequalities | College Algebra | Math | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:52.106348",
+      "elapsed": 365.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Linear equations and inequalities | College Algebra | Math | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:54.116411",
+      "elapsed": 367.68,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Linear equations and inequalities | College Algebra | Math | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:56.122547",
+      "elapsed": 369.69,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Linear equations and inequalities | College Algebra | Math | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:56.624427",
+      "elapsed": 370.19,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2009,
+          "y": 924,
+          "button": "Button.left",
+          "window": "Linear equations and inequalities | College Algebra | Math | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:58.153037",
+      "elapsed": 371.72,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:31:59.425115",
+      "elapsed": 372.99,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2691,
+          "y": 1640,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:00.201405",
+      "elapsed": 373.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:02.202114",
+      "elapsed": 375.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:02.770345",
+      "elapsed": 376.34,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2796,
+          "y": 411,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:04.215387",
+      "elapsed": 377.78,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:06.290565",
+      "elapsed": 379.86,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:08.402508",
+      "elapsed": 381.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:10.500785",
+      "elapsed": 384.07,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:12.520650",
+      "elapsed": 386.09,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:14.521542",
+      "elapsed": 388.09,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:16.324020",
+      "elapsed": 389.89,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1301,
+          "y": 1312,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:16.536656",
+      "elapsed": 390.1,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:18.290159",
+      "elapsed": 391.86,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2076,
+          "y": 322,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:18.624828",
+      "elapsed": 392.19,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:18.950405",
+      "elapsed": 392.52,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2076,
+          "y": 322,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:20.801217",
+      "elapsed": 394.37,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:21.992134",
+      "elapsed": 395.56,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1875,
+          "y": 1183,
+          "button": "Button.left",
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:22.917521",
+      "elapsed": 396.48,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:24.906401",
+      "elapsed": 398.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:26.903235",
+      "elapsed": 400.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:28.997048",
+      "elapsed": 402.56,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:31.104604",
+      "elapsed": 404.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:33.097392",
+      "elapsed": 406.66,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:35.203002",
+      "elapsed": 408.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:37.196483",
+      "elapsed": 410.76,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:39.300546",
+      "elapsed": 412.87,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:41.298637",
+      "elapsed": 414.87,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:43.403077",
+      "elapsed": 416.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:45.402851",
+      "elapsed": 418.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:47.502918",
+      "elapsed": 421.07,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:49.549842",
+      "elapsed": 423.12,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:51.580522",
+      "elapsed": 425.15,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:53.579364",
+      "elapsed": 427.15,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:55.680560",
+      "elapsed": 429.25,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:57.682346",
+      "elapsed": 431.25,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:32:59.682816",
+      "elapsed": 433.25,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:01.678508",
+      "elapsed": 435.24,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:03.781941",
+      "elapsed": 437.35,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:05.778109",
+      "elapsed": 439.34,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:07.881508",
+      "elapsed": 441.45,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:09.883069",
+      "elapsed": 443.45,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:11.883855",
+      "elapsed": 445.45,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:13.875969",
+      "elapsed": 447.44,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:15.976027",
+      "elapsed": 449.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:18.092537",
+      "elapsed": 451.66,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:20.100228",
+      "elapsed": 453.67,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:22.096892",
+      "elapsed": 455.66,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:24.199210",
+      "elapsed": 457.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:26.202424",
+      "elapsed": 459.77,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:28.196195",
+      "elapsed": 461.76,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:30.296669",
+      "elapsed": 463.86,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:32.303078",
+      "elapsed": 465.87,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:34.303520",
+      "elapsed": 467.87,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:36.402854",
+      "elapsed": 469.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:38.404994",
+      "elapsed": 471.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:40.403898",
+      "elapsed": 473.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:42.418010",
+      "elapsed": 475.98,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:44.420665",
+      "elapsed": 477.99,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:46.420006",
+      "elapsed": 479.99,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:48.420290",
+      "elapsed": 481.99,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:50.519940",
+      "elapsed": 484.09,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:52.620272",
+      "elapsed": 486.19,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:54.619139",
+      "elapsed": 488.19,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:56.618316",
+      "elapsed": 490.18,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:33:58.618038",
+      "elapsed": 492.18,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:00.718751",
+      "elapsed": 494.29,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:02.718270",
+      "elapsed": 496.28,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:04.820228",
+      "elapsed": 498.39,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:06.821149",
+      "elapsed": 500.39,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:08.948717",
+      "elapsed": 502.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:10.951656",
+      "elapsed": 504.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:12.947162",
+      "elapsed": 506.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:15.053483",
+      "elapsed": 508.62,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:17.054427",
+      "elapsed": 510.62,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:19.153551",
+      "elapsed": 512.72,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:21.251571",
+      "elapsed": 514.82,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:23.256219",
+      "elapsed": 516.82,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:25.252509",
+      "elapsed": 518.82,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:27.356564",
+      "elapsed": 520.92,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:29.367074",
+      "elapsed": 522.93,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:31.371324",
+      "elapsed": 524.94,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:33.370206",
+      "elapsed": 526.94,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:35.473247",
+      "elapsed": 529.04,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:37.486522",
+      "elapsed": 531.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:39.487542",
+      "elapsed": 533.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:41.589787",
+      "elapsed": 535.16,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:43.601512",
+      "elapsed": 537.17,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:45.597740",
+      "elapsed": 539.16,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:47.757991",
+      "elapsed": 541.32,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:49.768080",
+      "elapsed": 543.33,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:51.772437",
+      "elapsed": 545.34,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:53.775989",
+      "elapsed": 547.34,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:55.786342",
+      "elapsed": 549.35,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:57.791100",
+      "elapsed": 551.36,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:34:59.808122",
+      "elapsed": 553.37,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:01.821014",
+      "elapsed": 555.39,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:03.837672",
+      "elapsed": 557.4,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:05.849867",
+      "elapsed": 559.42,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:07.854500",
+      "elapsed": 561.42,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:09.854835",
+      "elapsed": 563.42,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:11.859689",
+      "elapsed": 565.43,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:13.871325",
+      "elapsed": 567.44,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:15.889877",
+      "elapsed": 569.46,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:17.904870",
+      "elapsed": 571.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:19.906528",
+      "elapsed": 573.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:21.923153",
+      "elapsed": 575.49,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:23.940588",
+      "elapsed": 577.51,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:25.952737",
+      "elapsed": 579.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:27.956692",
+      "elapsed": 581.52,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:29.967854",
+      "elapsed": 583.53,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:31.968654",
+      "elapsed": 585.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:33.968876",
+      "elapsed": 587.54,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:36.070516",
+      "elapsed": 589.64,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:38.069831",
+      "elapsed": 591.64,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:40.074252",
+      "elapsed": 593.64,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:42.082067",
+      "elapsed": 595.65,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:44.098464",
+      "elapsed": 597.66,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:46.110932",
+      "elapsed": 599.68,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:48.143442",
+      "elapsed": 601.71,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:50.171762",
+      "elapsed": 603.74,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:52.176328",
+      "elapsed": 605.74,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:54.181965",
+      "elapsed": 607.75,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:56.198302",
+      "elapsed": 609.76,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:35:58.229712",
+      "elapsed": 611.8,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:00.248373",
+      "elapsed": 613.81,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:02.266588",
+      "elapsed": 615.83,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:04.313281",
+      "elapsed": 617.88,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:06.315620",
+      "elapsed": 619.88,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:08.330239",
+      "elapsed": 621.9,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:10.355915",
+      "elapsed": 623.92,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:12.367794",
+      "elapsed": 625.93,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:14.385160",
+      "elapsed": 627.95,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:16.399343",
+      "elapsed": 629.97,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:18.415601",
+      "elapsed": 631.98,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:20.427475",
+      "elapsed": 633.99,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:22.454255",
+      "elapsed": 636.02,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:24.471567",
+      "elapsed": 638.04,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:26.491607",
+      "elapsed": 640.06,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:28.515213",
+      "elapsed": 642.08,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:30.528410",
+      "elapsed": 644.09,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:32.543207",
+      "elapsed": 646.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:34.557755",
+      "elapsed": 648.12,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:36.568392",
+      "elapsed": 650.13,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:38.577879",
+      "elapsed": 652.14,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:40.123980",
+      "elapsed": 653.69,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 239,
+          "y": 394,
+          "button": "Button.left",
+          "window": "Equations with parentheses (video) | Khan Academy and 4 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:40.604997",
+      "elapsed": 654.17,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:41.609471",
+      "elapsed": 655.18,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 2647,
+          "y": 21,
+          "button": "Button.left",
+          "window": "Equations with parentheses (practice) | Khan Academy and 3 more pages - Personal - Microsoft\u200b Edge Beta"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:43.015298",
+      "elapsed": 656.58,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:43.389366",
+      "elapsed": 656.96,
+      "type": "action",
+      "data": {
+        "action": "mouse_click",
+        "parameters": {
+          "x": 1856,
+          "y": 1768,
+          "button": "Button.left",
+          "window": ""
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:44.789253",
+      "elapsed": 658.36,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:46.846728",
+      "elapsed": 660.41,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:48.289325",
+      "elapsed": 661.86,
+      "type": "action",
+      "data": {
+        "action": "key_press",
+        "parameters": {
+          "key": "ctrl_l"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:48.639458",
+      "elapsed": 662.21,
+      "type": "action",
+      "data": {
+        "action": "key_press",
+        "parameters": {
+          "key": "caps_lock"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:48.639458",
+      "elapsed": 662.21,
+      "type": "action",
+      "data": {
+        "action": "key_press",
+        "parameters": {
+          "key": "shift"
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:48.901909",
+      "elapsed": 662.47,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T22:36:49.137875",
+      "elapsed": 662.7,
+      "type": "action",
+      "data": {
+        "action": "key_press",
+        "parameters": {
+          "key": "shift"
+        },
+        "success": true
+      }
+    }
+  ]
+}

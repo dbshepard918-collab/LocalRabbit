@@ -1,0 +1,100 @@
+        expand=True,
+        border_color="#6c5ce7",
+        focused_border_color="#a29bfe",
+        on_submit=lambda e: run_task(e),
+    )
+
+    def run_task(e):
+        task = task_input.value.strip()
+        if not task:
+            return
+        log_message(f"> Task: {task}", ft.Colors.CYAN)
+        task_input.value = ""
+        page.update()
+        def execute():
+            log_message("  [Agent] Planning...", ft.Colors.YELLOW)
+            response = ask_agent(task)
+            result = execute_action(response)
+            
+            if result["status"] == "executed":
+                log_message(f"  [Tool] {result['tool']}: {result['result']}", ft.Colors.GREEN)
+                if result.get("reasoning"):
+                    log_message(f"  [Why] {result['reasoning']}", ft.Colors.WHITE70)
+            elif result["status"] == "response":
+                log_message(f"  {result.get('text', '')}", ft.Colors.GREEN)
+            else:
+                log_message(f"  {result}", ft.Colors.AMBER)
+            
+            remember(task, str(result), current_mode)
+        threading.Thread(target=execute, daemon=True).start()
+
+    def schedule_task(e):
+        """Add task to background agent queue"""
+        task = task_input.value.strip()
+        if not task:
+            return
+        pending_tasks.append(task)
+        log_message(f"  [Scheduled] Task queued: {task}", ft.Colors.AMBER)
+        task_input.value = ""
+        page.update()
+
+    def voice_input(e):
+        """Record and transcribe voice input"""
+        if not AUDIO_AVAILABLE:
+            log_message("  [Voice] Audio not available (install sounddevice)", ft.Colors.RED)
+            return
+        if not WHISPER_AVAILABLE:
+            log_message("  [Voice] Faster-Whisper not available", ft.Colors.RED)
+            return
+        def do_voice():
+            log_message(f"  [Voice] Listening for {RECORD_SECONDS}s...", ft.Colors.AMBER)
+            text = listen_and_transcribe()
+            if text and text != "Audio recording failed":
+                log_message(f"  [Voice] Heard: {text}", ft.Colors.CYAN)
+                task_input.value = text
+                page.update()
+                # Auto-execute the voice command
+                pending_tasks.append(text)
+                log_message("  [Agent] Voice command queued", ft.Colors.AMBER)
+            else:
+                log_message(f"  [Voice] {text}", ft.Colors.RED)
+        threading.Thread(target=do_voice, daemon=True).start()
+
+    def toggle_agent(e):
+        """Toggle background agent on/off"""
+        global agent_active
+        agent_active = not agent_active
+        state = "Active" if agent_active else "Paused"
+        agent_status.value = f"Agent: {state}"
+        agent_status.color = ft.Colors.AMBER if agent_active else ft.Colors.RED
+        log_message(f"  [Agent] Background agent {state.lower()}", ft.Colors.AMBER)
+        page.update()
+
+    def show_memories(e):
+        """Display stored memories"""
+        rows = recall(10)
+        log_message("  [Memory] Recent memories:", ft.Colors.BLUE_200)
+        if not rows:
+            log_message("    No memories yet.", ft.Colors.WHITE70)
+        for r in rows:
+            log_message(f"    [{r[0][:16]}] {r[1][:40]}: {r[2][:50]}", ft.Colors.WHITE70)
+
+    def run_vision(e):
+        """Take screenshot and analyze with vision model"""
+        def do_vision():
+            log_message("  [Vision] Capturing screen...", ft.Colors.AMBER)
+            take_screenshot()
+            log_message("  [Vision] Analyzing with LLM...", ft.Colors.YELLOW)
+            with open(SCREENSHOT_PATH, "rb") as f:
+                img_b64 = base64.b64encode(f.read()).decode()
+            try:
+                resp = requests.post(
+                    f"{OLLAMA_URL}/api/generate",
+                    json={"model": "llava", "prompt": "Describe what you see on screen. List any UI elements, text, and windows visible.", "images": [img_b64], "stream": False},
+                    timeout=120
+                )
+                if resp.status_code == 200:
+                    result = resp.json().get("response", "No response")
+                    log_message(f"  [Vision] {result[:200]}", ft.Colors.GREEN)
+                    remember("vision_query", result[:200], "vision")
+                else:

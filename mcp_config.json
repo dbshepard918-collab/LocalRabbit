@@ -1,0 +1,24 @@
+{
+  "mcp": {
+    "servers": {
+      "interactive-mcp": {
+        "command": "node",
+        "args": [
+          "C:/Users/dbshe/Desktop/localrabbit/interactive-mcp/dist/index.js"
+        ]
+      }
+    }
+  },
+  "localrabbit": {
+    "mcp_server_path": "C:/Users/dbshe/Desktop/localrabbit/interactive-mcp/dist/index.js",
+    "transport": "stdio",
+    "auto_start": true,
+    "tools": [
+      "request_user_input",
+      "message_complete_notification",
+      "start_intensive_chat",
+      "ask_intensive_chat",
+      "stop_intensive_chat"
+    ]
+  }
+}

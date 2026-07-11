@@ -1,0 +1,59 @@
+{
+  "session_start": "2026-07-04T20:47:15.547524",
+  "last_updated": "2026-07-04T20:47:56.782222",
+  "total_entries": 5,
+  "entries": [
+    {
+      "timestamp": "2026-07-04T20:47:15.547524",
+      "type": "system",
+      "description": "Screen recording started",
+      "metadata": {
+        "capture_interval": 2,
+        "vision_enabled": true,
+        "input_monitoring": true
+      }
+    },
+    {
+      "timestamp": "2026-07-04T20:47:17.012989",
+      "type": "mouse_event",
+      "description": "Mouse left clicked at (423, 856)",
+      "metadata": {
+        "x": 423,
+        "y": 856,
+        "button": "left",
+        "action": "click"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T20:47:24.982689",
+      "type": "mouse_event",
+      "description": "Mouse left clicked at (440, 1441)",
+      "metadata": {
+        "x": 440,
+        "y": 1441,
+        "button": "left",
+        "action": "click"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T20:47:35.012801",
+      "type": "system",
+      "description": "Screen recording stopped",
+      "metadata": {
+        "total_frames": 1,
+        "duration_seconds": 19.469889640808105
+      }
+    },
+    {
+      "timestamp": "2026-07-04T20:47:56.781167",
+      "type": "screen_capture",
+      "description": " The image shows a computer screen with two main windows open. In the foreground, there's a web browser window with a webpage displayed that includes a section titled \"Local Rabbit,\" which suggests it may be related to rabbits or pet care. There are options for creating an account and logging in, as well as some text input fields and buttons.\n\nThe background window appears to show a command prompt or terminal window with some scripting code visible on the screen, indicating that someone is either running a script or a command-line interface for some purpose related to software development or deployment. The specific nature of the scripts or commands isn't clear from the image.\n\nOverall, it seems like the user may be multitasking between working with the web application and potentially managing or configuring their system using the terminal window. ",
+      "metadata": {
+        "filename": "frame_20260704_204715_645.jpg",
+        "filepath": "recordings\\session_20260704_204715\\frame_20260704_204715_645.jpg",
+        "frame_number": 1,
+        "resolution": "2880x1800"
+      }
+    }
+  ]
+}

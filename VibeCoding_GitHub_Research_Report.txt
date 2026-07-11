@@ -1,0 +1,71 @@
+﻿VibeCoding GitHub Research Report for LocalRabbit Integration
+Date: July 4, 2026
+
+EXECUTIVE SUMMARY
+Extensive GitHub research reveals a thriving VibeCoding ecosystem with 14.2k+ repos.
+Multiple projects are directly relevant to LocalRabbit integration.
+All findings filtered for LOCAL implementation compatibility (no cloud dependencies).
+
+Searches: "vibe coding" (47.3k), "VibeCoding" (14.2k), "local AI coding assistant ollama" (321), "vibe coding local agent MCP" (8)
+
+TOP PRIORITY REPOS FOR LOCALRABBIT
+===================================
+1. ttommyth/interactive-mcp [349 stars] - Local cross-platform MCP server for AI Agent interaction
+2. nullmastermind/vibervn-context-engine [32 stars] - Local-first code context engine via MCP (Rust)
+3. informed-vibe-atelier-prod - Local-first OS for AI co-founders, bring your own provider
+4. tiger-code-companion - Local/MCP code agent for vibe coders
+5. sunchan-seo/kex - Local MCP keyword-indexed knowledge exchange (Go)
+6. Agentic-Vibe-Fleet - Production-grade autonomous agent orchestration framework
+
+LOCAL AI CODING ASSISTANTS (Ollama)
+====================================
+7. Foadsf/ollama-code - FLOSS terminal coding assistant powered by Ollama
+8. Palm1r/QodeAssist [423 stars] - Local AI coding plugin (C++)
+9. neokd/NeoGPT [83 stars] - Local AI with Llama3, Phi3, Ollama
+10. HanSyngha/Local-CLI - Offline AI CLI with Plan-Execute architecture
+11. gebeta-Sovereign-code-assistant - Self-hosted local-first AI engineering
+
+CURATED GUIDES
+==============
+12. awesome-vibe-coding [4900 stars] - Master list: CCHub, Dyad, bolt.diy, Superset, Parallel Code
+13. Awesome-Vibecoding-Guide [729 stars] - Real commercial project patterns
+14. how-to-vibecoding [836 stars] - MCP + Skills + Agent tutorial
+15. vibe-coding-prompt-template [2600 stars] - PRD/Tech Design templates
+16. bkit-claude-code [569 stars] - PDCA methodology for AI-native dev
+
+CLI TOOLS (Local-Compatible)
+=============================
+17. block/goose - On-machine AI agent via MCP
+18. paul-gauthier/aider - AI pair programming, works with Ollama
+19. continuedev/continue - Open-source, supports local models
+20. TabbyML/tabby - Self-hosted Copilot alternative
+21. gptme - Personal terminal AI agent with local tools
+22. opencode - Terminal AI agent, 75+ LLM providers, LSP
+23. charmbracelet/crush - Multi-model terminal coding agent
+24. RA.Aid - Standalone agent on LangGraph
+25. QwenLM/qwen-code - Terminal coding agent
+
+DESKTOP APPS
+============
+26. desktop-cc-gui [3500 stars] - VibeCoding desktop platform
+27. m-courtyard [150 stars] - Zero-cloud Tauri desktop app
+28. vibe-kanban [27300 stars] - Agent task management (Rust)
+
+ARCHITECTURAL PATTERNS
+======================
+1. MCP Protocol - Communication layer for local AI agents
+2. Ollama Integration - Local LLM inference (Llama3, Phi3, DeepSeek, Mistral)
+3. Multi-Agent Orchestration - Parallel agent execution with Git worktree isolation
+4. Tauri + React + Rust - Privacy-first desktop architecture
+5. Semantic Code Indexing - Local codebase understanding
+6. PDCA/Plan-Execute - Structured workflow methodology
+
+RECOMMENDED INTEGRATION APPROACH
+=================================
+Phase 1: Implement local MCP server + Ollama + code indexing
+Phase 2: Build autonomous agent framework + Plan-Execute + multi-agent
+Phase 3: Add workflow templates + human-in-loop + self-learning + knowledge mgmt
+
+Tech Stack: Python + TypeScript, Ollama, MCP, Tauri, tree-sitter, Git
+
+EXCLUDED (Cloud-Dependent): OpenVibeCoding, vibesdk, Google Antigravity, Cursor Cloud

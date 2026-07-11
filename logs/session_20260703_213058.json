@@ -1,0 +1,136 @@
+{
+  "session": "20260703_213058",
+  "start": "2026-07-03T21:30:58.169477",
+  "entries": [
+    {
+      "timestamp": "2026-07-03T21:30:58.169476",
+      "elapsed": 0.0,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:00.189825",
+      "elapsed": 2.02,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:02.211120",
+      "elapsed": 4.04,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:04.224091",
+      "elapsed": 6.05,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:06.237099",
+      "elapsed": 8.07,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:08.267597",
+      "elapsed": 10.1,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:10.281966",
+      "elapsed": 12.11,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:12.293425",
+      "elapsed": 14.12,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:14.307347",
+      "elapsed": 16.14,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    },
+    {
+      "timestamp": "2026-07-03T21:31:16.325028",
+      "elapsed": 18.16,
+      "type": "action",
+      "data": {
+        "action": "screen_capture",
+        "parameters": {
+          "window": "Windows PowerShell",
+          "has_image": true
+        },
+        "success": true
+      }
+    }
+  ]
+}

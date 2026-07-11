@@ -1,0 +1,100 @@
+                    log_message(f"  [Vision] Error: {resp.status_code}", ft.Colors.RED)
+            except Exception as ex:
+                log_message(f"  [Vision] Error: {str(ex)}", ft.Colors.RED)
+        threading.Thread(target=do_vision, daemon=True).start()
+
+    # Buttons
+    run_btn = ft.FilledButton("Run", icon=ft.Icons.PLAY_ARROW, on_click=run_task,
+                              style=ft.ButtonStyle(bgcolor="#6c5ce7"))
+    schedule_btn = ft.IconButton(ft.Icons.SCHEDULE, on_click=schedule_task, 
+                                 tooltip="Queue for background agent")
+    voice_btn = ft.IconButton(ft.Icons.MIC, on_click=voice_input,
+                              tooltip="Voice input (Faster-Whisper)")
+    vision_btn = ft.IconButton(ft.Icons.VISIBILITY, on_click=run_vision,
+                               tooltip="Vision: analyze screen")
+    agent_toggle_btn = ft.IconButton(ft.Icons.SMART_TOY, on_click=toggle_agent,
+                                     tooltip="Toggle background agent")
+    memory_btn = ft.IconButton(ft.Icons.MEMORY, on_click=show_memories,
+                               tooltip="Show memories")
+
+    # Modes
+    modes = [
+        ("Home", ft.Icons.HOME),
+        ("Watch Mode", ft.Icons.VISIBILITY),
+        ("Vision Query", ft.Icons.IMAGE_SEARCH),
+        ("Agent Loop", ft.Icons.LOOP),
+        ("Build Workflow", ft.Icons.BUILD),
+        ("Replay Workflow", ft.Icons.REPLAY),
+        ("Planner", ft.Icons.CALENDAR_TODAY),
+        ("Record", ft.Icons.FIBER_MANUAL_RECORD),
+    ]
+
+    mode_title = ft.Text(current_mode, size=22, weight=ft.FontWeight.BOLD)
+
+    def on_mode_click(e, mode_name):
+        nonlocal current_mode
+        current_mode = mode_name
+        mode_title.value = mode_name
+        log_message(f"Switched to: {mode_name}", ft.Colors.AMBER)
+        for item in sidebar_items.controls:
+            if hasattr(item, "data"):
+                item.bgcolor = "#6c5ce7" if item.data == mode_name else None
+        page.update()
+
+    sidebar_items = ft.Column(spacing=2)
+    for mode_name, icon in modes:
+        btn = ft.Container(
+            content=ft.Row([
+                ft.Icon(icon, size=20, color=ft.Colors.WHITE70),
+                ft.Text(mode_name, size=13, color=ft.Colors.WHITE70),
+            ], spacing=10),
+            padding=10,
+            border_radius=8,
+            data=mode_name,
+            bgcolor="#6c5ce7" if mode_name == "Home" else None,
+            on_click=lambda e, m=mode_name: on_mode_click(e, m),
+            ink=True,
+        )
+        sidebar_items.controls.append(btn)
+
+    sidebar = ft.Container(
+        content=ft.Column([
+            ft.Container(
+                content=ft.Text("LocalRabbit", size=18, weight=ft.FontWeight.BOLD, color=ft.Colors.WHITE),
+                padding=15,
+            ),
+            ft.Divider(height=1, color=ft.Colors.WHITE24),
+            sidebar_items,
+            ft.Container(expand=True),
+            sync_status_bar,
+            agent_status,
+            status_indicator,
+        ], spacing=0, expand=True),
+        width=200,
+        bgcolor=ft.Colors.with_opacity(0.95, ft.Colors.SURFACE),
+    )
+
+    model_info = ft.Row([
+        ft.Text(f"Model: {MODEL}", size=12, color=ft.Colors.WHITE70),
+        ft.Text("|", size=12, color=ft.Colors.WHITE24),
+        ft.Text(f"URL: {OLLAMA_URL}", size=12, color=ft.Colors.WHITE70),
+        ft.Text("|", size=12, color=ft.Colors.WHITE24),
+        ft.Text(f"Agent: {AGENT_INTERVAL}s interval", size=12, color=ft.Colors.AMBER),
+    ], spacing=10)
+
+    # Main content area
+    main_content = ft.Column([
+        ft.Container(content=ft.Column([mode_title, model_info]), padding=20),
+        ft.Divider(height=1, color=ft.Colors.WHITE24),
+        ft.Container(content=output_log, expand=True, padding=15, bgcolor=ft.Colors.with_opacity(0.3, ft.Colors.SURFACE),
+                     border_radius=8, margin=10),
+        ft.Container(content=ft.Row([
+            voice_btn, task_input, run_btn, schedule_btn, vision_btn, agent_toggle_btn, memory_btn
+        ], spacing=10), padding=15),
+    ], expand=True)
+
+    page.add(ft.Row([sidebar, ft.VerticalDivider(width=1), ft.Container(content=main_content, expand=True)], expand=True))
+
+    # Welcome messages
+    log_message("=" * 50, ft.Colors.BLUE_200)
+    log_message("  LocalRabbit AI Desktop Agent - R1 Style", ft.Colors.BLUE_200)

@@ -1,0 +1,81 @@
+import base64
+import os
+import hashlib
+
+def create_sample_file(filename, content):
+    """Creates an initial file to test the process."""
+    with open(filename, 'w', encoding='utf-8') as f:
+        f.write(content)
+
+def read_file(filename, mode='rb'):
+    """Reads data from a file."""
+    with open(filename, mode) as f:
+        return f.read()
+
+def write_file(filename, data, mode='wb'):
+    """Writes data to a file."""
+    with open(filename, mode) as f:
+        f.write(data)
+
+def get_hash(data):
+    """Generates a SHA-256 hash of the data for verification."""
+    return hashlib.sha256(data).hexdigest()
+
+def main():
+    # File names used in the automated process
+    original_file = "1_original_data.txt"
+    encoded_file = "2_encoded_data.txt"
+    decoded_file = "3_decoded_data.txt"
+
+    print("--- Starting Automated File Processing ---\n")
+
+    # 1. Setup: Create the original file automatically
+    sample_text = "This is a strictly automated test to read, encode, write, decode, and verify data."
+    create_sample_file(original_file, sample_text)
+    print(f"[*] Created original file: '{original_file}'")
+
+    # 2. Read the original file
+    original_data = read_file(original_file)
+    print("[*] Read original data into memory.")
+
+    # 3. Encode the data (Using Base64)
+    encoded_data = base64.b64encode(original_data)
+    print("[*] Encoded data to Base64.")
+
+    # 4. Write the encoded data to a new file
+    write_file(encoded_file, encoded_data)
+    print(f"[*] Wrote encoded data to: '{encoded_file}'")
+
+    # 5. Read the encoded file back from the disk
+    read_back_encoded = read_file(encoded_file)
+    print(f"[*] Read encoded data back from: '{encoded_file}'")
+
+    # 6. Decode the data back to its original state
+    decoded_data = base64.b64decode(read_back_encoded)
+    print("[*] Decoded data back to original format.")
+
+    # 7. Write the decoded data to a final file
+    write_file(decoded_file, decoded_data)
+    print(f"[*] Wrote decoded data to: '{decoded_file}'")
+
+    # 8. Verify and Compare
+    print("\n--- Verification Phase ---")
+    original_hash = get_hash(original_data)
+    decoded_hash = get_hash(decoded_data)
+
+    print(f"Original SHA-256 Hash: {original_hash}")
+    print(f"Decoded SHA-256 Hash:  {decoded_hash}")
+
+    # Direct comparison of the bytes
+    if original_data == decoded_data and original_hash == decoded_hash:
+        print("\n✅ SUCCESS: The decoded data matches the original data perfectly!")
+    else:
+        print("\n❌ ERROR: The data does not match. Something went wrong during encoding/decoding.")
+
+    # (Optional) Uncomment the lines below to clean up the files after running
+    # os.remove(original_file)
+    # os.remove(encoded_file)
+    # os.remove(decoded_file)
+
+if __name__ == "__main__":
+    main()

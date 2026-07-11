@@ -1,0 +1,7 @@
+c=open(chr(98)+chr(54)+chr(52)+chr(95)+chr(118)+chr(101)+chr(114)+chr(105)+chr(102)+chr(121)+chr(46)+chr(116)+chr(120)+chr(116)).read().strip()
+f=open(chr(98)+chr(54)+chr(52)+chr(95)+chr(97)+chr(115)+chr(95)+chr(112)+chr(121)+chr(46)+chr(112)+chr(121),chr(119))
+f.write(chr(66)+chr(54)+chr(52)+chr(61)+chr(34))
+f.write(c)
+f.write(chr(34)+chr(10))
+f.close()
+print(chr(100)+chr(111)+chr(110)+chr(101))

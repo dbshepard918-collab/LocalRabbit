@@ -1,0 +1,132 @@
+{
+  "session_start": "2026-07-04T21:00:06.441630",
+  "last_updated": "2026-07-04T21:00:48.392314",
+  "total_entries": 11,
+  "entries": [
+    {
+      "timestamp": "2026-07-04T21:00:06.441630",
+      "type": "system",
+      "description": "Screen recording started",
+      "metadata": {
+        "capture_interval": 2,
+        "vision_enabled": true,
+        "input_monitoring": true
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.095829",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.191525",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.299384",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.399490",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.501414",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.602126",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:13.707342",
+      "type": "mouse_event",
+      "description": "Mouse scrolled down at (1440, 1012)",
+      "metadata": {
+        "x": 1440,
+        "y": 1012,
+        "dx": 0,
+        "dy": -1,
+        "action": "scroll"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:23.534593",
+      "type": "mouse_event",
+      "description": "Mouse left clicked at (535, 1540)",
+      "metadata": {
+        "x": 535,
+        "y": 1540,
+        "button": "left",
+        "action": "click"
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:33.565468",
+      "type": "system",
+      "description": "Screen recording stopped",
+      "metadata": {
+        "total_frames": 1,
+        "duration_seconds": 27.123838186264038
+      }
+    },
+    {
+      "timestamp": "2026-07-04T21:00:48.391700",
+      "type": "screen_capture",
+      "description": " The image shows a computer screen with several open windows. The main window displays a web interface for \"LocalRabbit,\" which appears to be an application or platform related to rabbits or pet care, as indicated by the logo and text like \"Posting everything.\"\n\nAnother window on the left side of the screen has a code editor open with what looks like HTML, CSS, and JavaScript files. This suggests that the user might be working on developing or modifying the LocalRabbit application.\n\nThe third visible window is a command prompt in the background, which indicates that the user may have been working on some commands related to their work with the application.\n\nOverall, the user seems to be multitasking, working on both the development of the LocalRabbit platform and managing content within it. The specific actions being taken are not clear from the image alone, but it's evident that there is ongoing activity on this computer for software development and management purposes. ",
+      "metadata": {
+        "filename": "frame_20260704_210006_515.jpg",
+        "filepath": "recordings\\session_20260704_210006\\frame_20260704_210006_515.jpg",
+        "frame_number": 1,
+        "resolution": "2880x1800"
+      }
+    }
+  ]
+}

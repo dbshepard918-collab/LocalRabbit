@@ -1,0 +1,100 @@
+        return "Chrome opened (shell)"
+
+def open_calculator():
+    subprocess.Popen("calc.exe")
+    return "Calculator opened"
+
+def open_explorer():
+    subprocess.Popen("explorer.exe")
+    return "File Explorer opened"
+
+def take_screenshot():
+    img = pyautogui.screenshot()
+    img.save(SCREENSHOT_PATH)
+    return f"Screenshot saved to {SCREENSHOT_PATH}"
+
+def search_web(query=""):
+    import webbrowser
+    webbrowser.open(f"https://www.google.com/search?q={query}")
+    return f"Searching web for: {query}"
+
+def get_system_info():
+    import platform
+    info = f"OS: {platform.system()} {platform.release()}, Python: {platform.python_version()}"
+    return info
+
+def list_memories():
+    rows = recall(5)
+    if not rows:
+        return "No memories stored yet."
+    return "\n".join([f"[{r[0][:16]}] {r[1]}: {r[2][:50]}" for r in rows])
+
+TOOLS = {
+    "open_notepad": open_notepad,
+    "open_chrome": open_chrome,
+    "open_calculator": open_calculator,
+    "open_explorer": open_explorer,
+    "take_screenshot": take_screenshot,
+    "search_web": search_web,
+    "get_system_info": get_system_info,
+    "list_memories": list_memories,
+}
+
+# ============================================================
+# OLLAMA LLM INTERFACE
+# ============================================================
+def check_ollama_connection():
+    try:
+        resp = requests.get(f"{OLLAMA_URL}/api/tags", timeout=3)
+        if resp.status_code == 200:
+            models = [m["name"] for m in resp.json().get("models", [])]
+            return True, models
+        return False, []
+    except Exception:
+        return False, []
+
+def check_gateway_health():
+    """Check OpenClaw Gateway health on port 18789"""
+    try:
+        resp = requests.get(f"{GATEWAY_URL}/health", timeout=2)
+        if resp.status_code == 200:
+            data = resp.json()
+            return data.get("ok", False), data.get("status", "unknown")
+        return False, f"HTTP {resp.status_code}"
+    except Exception as e:
+        return False, "offline"
+
+def check_raft_bridge_health():
+    """Check Raft Bridge health on port 56894"""
+    try:
+        resp = requests.get(f"{RAFT_BRIDGE_URL}/health", timeout=2)
+        if resp.status_code == 200:
+            data = resp.json()
+            return data.get("status", "") == "ok", data.get("profile", "unknown")
+        return False, f"HTTP {resp.status_code}"
+    except Exception as e:
+        return False, "offline"
+
+def query_ollama(prompt, model=MODEL):
+    try:
+        resp = requests.post(
+            f"{OLLAMA_URL}/api/generate",
+            json={"model": model, "prompt": prompt, "stream": False},
+            timeout=120
+        )
+        if resp.status_code == 200:
+            return resp.json().get("response", "No response")
+        return f"Error: {resp.status_code}"
+    except Exception as e:
+        return f"Error: {str(e)}"
+
+def ask_agent(goal, context=""):
+    """Ask the LLM to decide what tool to use (R1 Rabbit-style planning)"""
+    tools_list = ", ".join(TOOLS.keys())
+    prompt = f"""You are LocalRabbit, an AI desktop agent similar to Rabbit R1.
+You have these tools available: {tools_list}
+
+Your task: {goal}
+{f"Context: {context}" if context else ""}
+
+Respond with ONLY a JSON object like:

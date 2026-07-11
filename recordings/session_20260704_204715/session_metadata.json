@@ -1,0 +1,30 @@
+{
+  "session_name": "session_20260704_204715",
+  "created_at": "2026-07-04T20:47:15.534088",
+  "status": "completed",
+  "config": {
+    "capture_interval": 2,
+    "enable_vision": true,
+    "enable_input_monitoring": true
+  },
+  "started_at": "2026-07-04T20:47:15.542912",
+  "stopped_at": "2026-07-04T20:47:35.018454",
+  "final_status": {
+    "running": false,
+    "paused": false,
+    "frame_count": 1,
+    "elapsed_seconds": 0,
+    "capture_interval": 2,
+    "recordings_dir": "recordings\\session_20260704_204715",
+    "vision_enabled": true,
+    "input_monitoring": true,
+    "input_stats": {
+      "total_clicks": 2,
+      "total_keystrokes": 0,
+      "last_mouse_position": [
+        440,
+        1441
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+    log_message("=" * 50, ft.Colors.BLUE_200)
+    log_message("")
+    if connected:
+        log_message(f"  Ollama: Connected", ft.Colors.GREEN)
+        log_message(f"  Model: {MODEL}", ft.Colors.WHITE70)
+        log_message(f"  Models: {', '.join(models[:5])}", ft.Colors.WHITE70)
+    else:
+        log_message("  Ollama: NOT connected", ft.Colors.RED)
+        log_message("  Start Ollama to enable AI features", ft.Colors.YELLOW)
+    log_message("")
+    log_message(f"  [APScheduler] Background agent running (every {AGENT_INTERVAL}s)", ft.Colors.AMBER)
+    whisper_status = "Ready" if WHISPER_AVAILABLE else "Not installed"
+    audio_status = "Ready" if AUDIO_AVAILABLE else "Not installed"
+    log_message(f"  [Voice] Faster-Whisper: {whisper_status}",
+                ft.Colors.GREEN if WHISPER_AVAILABLE else ft.Colors.YELLOW)
+    log_message(f"  [Audio] Sounddevice: {audio_status}",
+                ft.Colors.GREEN if AUDIO_AVAILABLE else ft.Colors.YELLOW)
+    log_message("")
+    log_message("  Controls: [Mic] Voice | [Run] Execute | [Schedule] Queue", ft.Colors.WHITE70)
+    log_message("  [Eye] Vision | [Robot] Toggle Agent | [Memory] Recall", ft.Colors.WHITE70)
+    log_message("  Type a task below and press Run, or use voice input.", ft.Colors.WHITE70)
+    log_message("")
+    log_message("  [Sync] OpenClaw Bridge Status:", ft.Colors.BLUE_200)
+    gw_ok2, gw_st2 = check_gateway_health()
+    raft_ok2, raft_st2 = check_raft_bridge_health()
+    gw_port = GATEWAY_URL.split(":")[-1].split("/")[0]
+    raft_port = RAFT_BRIDGE_URL.split(":")[-1].split("/")[0]
+    gw_status_text = "LIVE" if gw_ok2 else "OFFLINE"
+    raft_status_text = "OK" if raft_ok2 else "OFFLINE"
+    log_message(f"    Gateway (:{gw_port}): {gw_status_text} [{gw_st2}]",
+                ft.Colors.GREEN if gw_ok2 else ft.Colors.RED)
+    log_message(f"    Raft Bridge (:{raft_port}): {raft_status_text} [profile: {raft_st2}]",
+                ft.Colors.GREEN if raft_ok2 else ft.Colors.RED)
+
+    def on_close(e):
+        stop_scheduler()
+    page.on_close = on_close
+
+    # Periodic sync status refresh
+    def refresh_sync_status():
+        while True:
+            time.sleep(SYNC_CHECK_INTERVAL)
+            try:
+                gw_ok_new, gw_st = check_gateway_health()
+                raft_ok_new, raft_st = check_raft_bridge_health()
+                gw_c = ft.Colors.GREEN if gw_ok_new else ft.Colors.RED
+                raft_c = ft.Colors.GREEN if raft_ok_new else ft.Colors.RED
+                gw_dot.color = gw_c
+                gw_label.color = gw_c
+                raft_dot.color = raft_c
+                raft_label.color = raft_c
+                page.update()
+            except Exception:
+                pass
+    threading.Thread(target=refresh_sync_status, daemon=True).start()
+
+if __name__ == "__main__":
+    ft.app(target=main)
